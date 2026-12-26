@@ -1,0 +1,6 @@
+{
+  "name": "Aegis Border Screening",
+  "description": "AI-powered identity and travel document screening platform for OCR extraction, standard validation, tampering forensics, and biometric face verification.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
